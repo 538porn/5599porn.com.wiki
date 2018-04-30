@@ -1,0 +1,3 @@
+<div class='wrapper wrapper_on col-md-12 text-center'><a target='_blank' href='http://www.yan008.com/xlcp.html'><img class='img-responsive center-block' src='http://www.yan008.com/xlcp.gif' width='1000' height='90'></a></div>
+<div class='wrapper wrapper_on col-md-12 text-center'><a target='_blank' href='http://www.yan008.com/7916.html'><img class='img-responsive center-block' src='http://www.yan008.com/7916.gif' width='1000' height='60'></a></div>
+<div class='wrapper wrapper_on col-md-12 text-center'><a target='_blank' href='http://www.yan008.com/9520.html'><img class='img-responsive center-block' src='http://www.yan008.com/9520.gif' width='1000' height='60'></a></div>
